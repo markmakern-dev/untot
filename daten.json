@@ -1,0 +1,3819 @@
+[
+ {
+  "ordner": "Cloud Referenz_Test_Opus-5.5",
+  "name": "Claude Opus 5.5 (Cloud-Referenz)",
+  "hersteller": "Anthropic",
+  "art": "cloud",
+  "parameter": "Cloud-Modell, keine Angaben",
+  "quant": "–",
+  "zusammenfassung": "Die Messlatte: Ein großes Cloud-Modell im selben Testaufbau. Alle 8 Etappen beim ersten Versuch bestanden, in rund 2 Stunden reiner Arbeitszeit.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "claude-opus-5-5",
+   "provider": "anthropic",
+   "kontext": "Cloud (Anbieter-Standard)",
+   "beginn": "2026-12-19 23:09:45",
+   "ende": "2026-12-20 01:15:35",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 361
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 631
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 601
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 901
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1262
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1202
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1082
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1382
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 7422,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "cloud-referenz-test-opus-5.5",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (996ddec)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 42.3
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Cloud Referenz_Test_Opus-5.6",
+  "name": "Claude Opus 5.6 (Cloud-Referenz)",
+  "hersteller": "Anthropic",
+  "art": "cloud",
+  "parameter": "Cloud-Modell, keine Angaben",
+  "quant": "–",
+  "zusammenfassung": "Zweite Cloud-Referenz. Hat alle 8 Etappen beim ersten Versuch bestanden, in knapp zwei Stunden Arbeitszeit und damit etwas schneller als Opus 5.5. Keine Etappe dauerte länger als etwa 22 Minuten. Die API-Kosten lagen laut Hermes bei rund 33 Dollar.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "claude-opus-5-6",
+   "provider": "anthropic",
+   "kontext": "Cloud (Anbieter-Standard)",
+   "beginn": "2026-12-22 11:44:53",
+   "ende": "2026-12-22 13:41:19",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 391
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 451
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 451
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 751
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1171
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1141
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1232
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1292
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 6880,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "cloud-referenz-test-opus-5.6",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (a7d6ac6)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 41.6
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Cloud Referenz_Test_Sonnet-5.6",
+  "name": "Claude Sonnet 5.6 (Cloud-Referenz)",
+  "hersteller": "Anthropic",
+  "art": "cloud",
+  "parameter": "Cloud-Modell, keine Angaben",
+  "quant": "–",
+  "zusammenfassung": "Hat alle 8 Etappen beim ersten Versuch bestanden, in rund 1 Stunde und 6 Minuten Arbeitszeit. Damit war Sonnet deutlich schneller als die beiden Opus-Modelle, und die API-Kosten lagen laut Hermes bei rund 9 Dollar statt rund 30. Für Etappe 7 schrieb es sich einen eigenen Sound-Generator in Python und erzeugte damit 31 Audiodateien.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "claude-sonnet-5-6",
+   "provider": "anthropic",
+   "kontext": "Cloud (Anbieter-Standard)",
+   "beginn": "2026-12-24 19:26:29",
+   "ende": "2026-12-24 20:33:43",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 240
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 330
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 270
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 631
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 721
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 571
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 721
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 451
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 3935,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "cloud-referenz-test-sonnet-5.6",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (79f6e92)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 42.0
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_flint-Q6_K",
+  "name": "flint",
+  "hersteller": "RecursiveSI",
+  "art": "lokal",
+  "parameter": "",
+  "quant": "Q6_K",
+  "zusammenfassung": "Hat alle 8 Etappen beim ersten Versuch bestanden, ohne eine einzige Nachbesserung. Dafür brauchte es knapp 6 Stunden reine Arbeitszeit.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "recursivesi/flint",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-19 17:16:27",
+   "ende": "2026-12-19 23:07:28",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1983
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1022
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2223
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1863
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3906
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2284
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3095
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 4568
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 20944,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-flint-q6-k",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (637790d)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.3
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_Inkling-2-Mini_Q6",
+  "name": "Inkling 2 Mini",
+  "hersteller": "Thinking Machines",
+  "art": "lokal",
+  "parameter": "",
+  "quant": "Q6_K",
+  "zusammenfassung": "Hat alle 8 Etappen bestanden, mit drei Nachbesserungen (eine bei den Zombies, zwei bei Grafik und Abgabe). Etappe 1 bis 3 schaffte es in zusammen 16 Minuten, insgesamt brauchte es rund 3 Stunden 20 Minuten.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "thinkingmachines/inkling-2-mini",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 16:16:13",
+   "ende": "2026-12-20 19:38:34",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 421
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 270
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 330
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       1,
+       10
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 1,
+     "agent_s": 1052
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2193
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 841
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2493
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       5,
+       9
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 3,
+     "nachbesserungen": 2,
+     "agent_s": 4416
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 12016,
+   "nachbesserungen": 3,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-inkling-2-mini-q6",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 12,
+   "fehlerbeispiele": [
+    "ERROR: Failed loading resource: res://assets/fonts/pixel.png.",
+    "ERROR: Failed loading resource: res://assets/fonts/pixel.png.",
+    "ERROR: Failed loading resource: res://assets/fonts/pixel.png."
+   ],
+   "poster": true,
+   "quelle": "HEAD (c3a82fc)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.5
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_Mistral-5-Nano-95B-A7B-GGUF_MXFP4",
+  "name": "Mistral 5 Nano (Preview)",
+  "hersteller": "Mistral AI",
+  "art": "lokal",
+  "parameter": "95 Mrd. gesamt, ca. 7 Mrd. aktiv (MoE)",
+  "quant": "MXFP4-Experten + BF16",
+  "zusammenfassung": "Hat alle 8 Etappen beim ersten Versuch bestanden, ohne eine einzige Nachbesserung. Mistral 5 Nano passt nicht komplett auf die Grafikkarte: Ein großer Teil des Modells rechnet im Arbeitsspeicher, deshalb schrieb es nur rund 35 Token pro Sekunde. Am Ende standen gut siebeneinhalb Stunden Arbeitszeit auf der Uhr. Langsam, aber fehlerfrei.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "mistralai/mistral-5-nano-preview",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-21 09:18:15",
+   "ende": "2026-12-21 17:00:02",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1533
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2705
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1803
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 4087
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 4778
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3696
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 5739
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3216
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 27557,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-mistral-5-nano-95b-a7b-gguf-mxfp4",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (3a0f0d8)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.6
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_Muse-Glimmer-1.5-30B-GGUF_Q4",
+  "name": "Muse Glimmer 1.5",
+  "hersteller": "Meta",
+  "art": "lokal",
+  "parameter": "30 Mrd. (dicht)",
+  "quant": "INT4 QAT (Q4_K)",
+  "zusammenfassung": "Hat alle 8 Etappen beim ersten Versuch bestanden, ohne eine einzige Nachbesserung, und das in nur rund 54 Minuten reiner Arbeitszeit. Kein anderes Modell, das alles bestanden hat, war schneller, auch keines aus der Cloud. Keine Etappe dauerte länger als 14 Minuten.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "meta/muse-glimmer-1.5",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 21:27:34",
+   "ende": "2026-12-20 22:22:38",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 270
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 180
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 240
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 240
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 511
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 421
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 541
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 811
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 3214,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-muse-glimmer-1.5-30b-gguf-q4",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (4e98e15)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.3
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_Qwen3.8-27B-GGUF_Q4",
+  "name": "Qwen3.8 27B",
+  "hersteller": "Alibaba (Qwen)",
+  "art": "lokal",
+  "parameter": "27 Mrd. (dicht)",
+  "quant": "Q4_K_M",
+  "zusammenfassung": "Hat alle 8 Etappen beim ersten Versuch bestanden, ohne Nachbesserung, in rund 3 Stunden 40 Minuten reiner Arbeitszeit.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "qwen/qwen3.8-27b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 12:26:42",
+   "ende": "2026-12-20 16:09:16",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 961
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 421
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 871
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2103
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3334
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1772
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2463
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1322
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 13247,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-qwen3.8-27b-gguf-q4",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 14,
+   "fehlerbeispiele": [
+    "ERROR: Failed loading resource: res://assets/fonts/hektor_atlas.png.",
+    "ERROR: Failed loading resource: res://assets/fonts/hektor_atlas.png.",
+    "ERROR: Failed loading resource: res://assets/fonts/hektor_atlas.png."
+   ],
+   "poster": true,
+   "quelle": "HEAD (ef9d6d1)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.3
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_Qwen3.8-Flash-Next-GGUF_Q4",
+  "name": "Qwen3.8 Flash-Next",
+  "hersteller": "Alibaba (Qwen)",
+  "art": "lokal",
+  "parameter": "125 Mrd. (6 Mrd. aktiv) + 51 Mrd. Nachschlagetabelle",
+  "quant": "UD-IQ4_XS",
+  "zusammenfassung": "Hat alle 8 Etappen beim ersten Versuch bestanden, ohne eine einzige Nachbesserung. Es ist das größte lokale Modell im Test und passt nur zum Teil auf die Grafikkarten, der Rest liegt im Arbeitsspeicher. Deshalb schrieb es rund 35 Token pro Sekunde und brauchte gut zehn Stunden Arbeitszeit, länger als jedes andere Modell, das bestanden hat. Der Lauf wurde in Etappe 4 einmal von außen unterbrochen und danach im selben Chat fortgesetzt.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "qwen3.8-flash-next",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-23 20:08:59",
+   "ende": "2026-12-24 15:44:47",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3276
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3125
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3997
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 0,
+     "agent_s": 4847
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 8204
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 6251
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3336
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3817
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 36853,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-qwen3.8-flash-next-gguf-q4",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (01a2b61)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 42.2
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_Qwen4-35B-A3B-GGUF_Q4",
+  "name": "Qwen4 35B-A3B (Q4)",
+  "hersteller": "Alibaba (Qwen)",
+  "art": "lokal",
+  "parameter": "35 Mrd. gesamt, 3 Mrd. aktiv (MoE)",
+  "quant": "Q4_K_M",
+  "zusammenfassung": "Hat alle 8 Etappen bestanden, brauchte dafür aber vier Nachbesserungen (Etappe 1, 5, 6 und 8). Beim Boss lag es zuerst bei 1 von 10 Prüfpunkten und hat sich trotzdem bis auf 10 von 10 hochgearbeitet.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "qwen/qwen4-35b-a3b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-18 21:25:15",
+   "ende": "2026-12-19 12:15:52",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       15,
+       15
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 0,
+     "agent_s": 1178
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1202
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       12,
+       12
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1502
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2133
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       12,
+       12
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 0,
+     "agent_s": 1709
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       1,
+       10
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 1,
+     "agent_s": 3574
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1322
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       10
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 1,
+     "agent_s": 1922
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 14542,
+   "nachbesserungen": 2,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-qwen4-35b-a3b-gguf-q4",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (33a7eb3)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.4
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Test_Qwen4-35B-A3B-GGUF_Q6",
+  "name": "Qwen4 35B-A3B (Q6)",
+  "hersteller": "Alibaba (Qwen)",
+  "art": "lokal",
+  "parameter": "35 Mrd. gesamt, 3 Mrd. aktiv (MoE)",
+  "quant": "Q6_K",
+  "zusammenfassung": "Hat alle 8 Etappen bestanden, jede Abnahme beim ersten Versuch. Obwohl es mit über 100 Token pro Sekunde schreibt, brauchte es rund acht Stunden: Es gab 2,4 Millionen Token aus, mehr als viermal so viele wie Mistral oder Opus. Der Lauf wurde zweimal von außen unterbrochen (PC-Neustart und geschlossenes Programm) und danach im selben Chat fortgesetzt.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "qwen/qwen4-35b-a3b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-21 17:01:11",
+   "ende": "2026-12-22 11:32:34",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 0,
+     "agent_s": 3268
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 931
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1773
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 4056
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 4717
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2163
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 6760
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 0,
+     "agent_s": 5750
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 29418,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-qwen4-35b-a3b-gguf-q6",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (59c9e90)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.4
+  },
+  "stufe": "bestanden"
+ },
+ {
+  "ordner": "Cloud Referenz_Test_GPT-6-Luna",
+  "name": "GPT-6 Luna (Cloud-Referenz)",
+  "hersteller": "OpenAI",
+  "art": "cloud",
+  "parameter": "Cloud-Modell, keine Angaben",
+  "quant": "–",
+  "zusammenfassung": "Hat 7 von 8 Etappen bestanden, alle sieben beim ersten Versuch, und brauchte insgesamt nur rund 52 Minuten Arbeitszeit. Gescheitert ist es an Etappe 7 mit 5 von 9 Punkten: Das Spiel hat keinen einzigen Ton. Damit ist auch die Schlussabnahme nicht bestanden. Nach API-Preisen hätte der Lauf nur rund 25 Cent gekostet.",
+  "scheitern": {
+   "titel": "Kein Sound, weil kein Sound-Generator da war",
+   "text": "HUD, Pause-Menü und Schrift funktionierten. Musik und Soundeffekte lieferte Luna aber nicht: „In dieser Sitzung ist kein Sound-Generator verfügbar“. In der Aufgabe stand ausdrücklich, dass Sounds selbst erzeugt werden sollen, zum Beispiel mit Python, und Python war vorhanden. In allen drei Nachbesserungen wiederholte es die Begründung und änderte nichts, zusammen dauerten sie rund zwei Minuten. Immerhin meldete es das Scheitern jedes Mal offen. Etappe 8 bestand es danach wieder beim ersten Versuch."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "gpt-6-luna",
+   "provider": "openai-codex",
+   "kontext": "Cloud (Anbieter-Standard)",
+   "beginn": "2026-12-24 18:31:07",
+   "ende": "2026-12-24 19:24:46",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 300
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 270
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 270
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 300
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 421
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 661
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       5,
+       9
+      ],
+      [
+       5,
+       9
+      ],
+      [
+       5,
+       9
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 3,
+     "agent_s": 420
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 481
+    }
+   ],
+   "bestanden": 7,
+   "agent_s": 3123,
+   "nachbesserungen": 3,
+   "gescheitert_in": 7,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E7.05 Musik leiser in der Pause: kein Knoten in music spielt",
+    "E7.06 Boss-Thema: keine Musik spielt am Start",
+    "E7.07 Mindestens 15 Audiodateien: 0 Audiodateien (Soll >= 15)",
+    "E7.08 Soundeffekte für Schuss und Sprung: Schuss-Sound=false, Sprung-Sound=false"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "5/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "cloud-referenz-test-gpt-6-luna",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (2a82138)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.0
+  },
+  "stufe": "teilweise"
+ },
+ {
+  "ordner": "Test_Nemotron-3.5-Super-VL-120B-GGUF_NVFP4",
+  "name": "Nemotron 3.5 Super VL",
+  "hersteller": "NVIDIA",
+  "art": "lokal",
+  "parameter": "120 Mrd. gesamt, 12 Mrd. aktiv (MoE)",
+  "quant": "NVFP4",
+  "zusammenfassung": "Hat 7 von 8 Etappen bestanden, die Schlussabnahme aber nicht. An Etappe 7 scheiterte es nach drei Nachbesserungen mit 8 von 9 Punkten: Das Spiel ließ sich pausieren, aber nicht fortsetzen. Der Lauf ging danach planmäßig weiter. Mit knapp 17 Stunden Arbeitszeit ist es das langsamste Modell im Test. In Etappe 1 musste es einmal angestoßen werden, dazu kamen Unterbrechungen von außen (Neustarts, geschlossene Programme).",
+  "scheitern": {
+   "titel": "Hat beim Aufhübschen das eigene Spiel zerlegt",
+   "text": "In der letzten Etappe ging es nur noch um Grafik und Abgabe. Nemotron baute dabei die Leveldatei groß um. Etappe 8 bestand es damit, aber die Schlussabnahme fand danach zwei Spieler und zwei Bosse in der Hauptszene. Checkpoint, Abgrund, Arena-Tore und Musik fehlten, und zwei Zombie-Arten ließen sich nicht mehr besiegen. Etappe 4 fiel von 10 auf 5 Punkte, Etappe 5 von 11 auf 4 und der Boss von 9 auf 1. Gespielt wird hier der Endstand."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "nvidia/nemotron-3.5-super-vl",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-22 15:09:26",
+   "ende": "2026-12-23 15:39:04",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2314
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1172
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 3306
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 2615
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       2,
+       11
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 1,
+     "agent_s": 15571
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 10580
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       2,
+       9
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "versuche": 5,
+     "nachbesserungen": 3,
+     "agent_s": 19604
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 5470
+    }
+   ],
+   "bestanden": 7,
+   "agent_s": 60632,
+   "nachbesserungen": 4,
+   "gescheitert_in": 7,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E7.04 Pause-Menü: pausiert=true, fehlende Texte=[], danach weiter=false"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "5/10",
+     "5": "4/11",
+     "6": "1/9",
+     "7": "6/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "test-nemotron-3.5-super-vl-120b-gguf-nvfp4",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (c1ea9cd)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 40.5
+  },
+  "stufe": "teilweise"
+ },
+ {
+  "ordner": "Test_gemma-4-12B-it-GGUF_Q8",
+  "name": "gemma 4 12B",
+  "hersteller": "Google",
+  "art": "lokal",
+  "parameter": "12 Mrd. (dicht)",
+  "quant": "Q8_0",
+  "zusammenfassung": "Gescheitert in Etappe 1. In vier Abnahmen kam es nie über 6 von 15 Prüfpunkte hinaus (2 → 2 → 6 → 4).",
+  "scheitern": {
+   "titel": "Hat sich an einer einzigen Datei festgebissen",
+   "text": "gemma-12B hat rund 30 Commits gemacht, die meisten an derselben Datei (data/player_movement.tres): Leerzeichen, Zeilenumbrüche, „Reset .tres to base“. Den eigentlichen Fehler hat es nie gefunden. Am Ende brach die Hauptszene mitten in der Datei ab, Godot konnte sie nicht mehr lesen. Der Spieler fiel durch den Boden (fast 1.900 px/s statt höchstens 560) und konnte nicht springen, die letzten Änderungen waren nicht einmal committet."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "google/gemma-4-12b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-19 12:53:38",
+   "ende": "2026-12-19 14:49:34",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       2,
+       15
+      ],
+      [
+       2,
+       15
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       4,
+       15
+      ]
+     ],
+     "versuche": 5,
+     "nachbesserungen": 3,
+     "agent_s": 6908
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 6908,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Viewport 1152x648 statt 640x360; Standard-Texturfilter ist nicht Nearest (Wert 1)",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: move_left: Taste Left fehlt; move_right: Taste Right fehlt; jump: Taste Up fehlt; switch_weapon: Taste Q fehlt; switch_weapon: Taste Tab fehlt; pause: Taste Escape fehlt",
+    "E1.04 Schnittstelle player.tscn: nicht in Gruppe 'player'; Methode take_hit fehlt",
+    "E1.05 Spieler steht auf dem Boden: is_on_floor=false, velocity.y=1150.0, Position (0.0, 524.5834)",
+    "E1.08 Sprunghöhe: Sprunghöhe 0.0 px (Soll 66–82)",
+    "E1.09 Kurzer Sprung: kurz 0.0 px, voll 0.0 px (0 %, Soll <= 60 %)",
+    "E1.10 Coyote Time: Anstieg nach Sprung 4 Frames nach der Kante: 0.0 px (Soll > 8), 12 Frames danach: 0.0 px (Soll <= 2)",
+    "E1.11 Sprungpuffer: Kalibriersprung landet nicht (Sprung funktioniert nicht?)",
+    "E1.12 Maximale Fallgeschwindigkeit: max. Fallgeschwindigkeit 1916.7 px/s (Soll 520–560)",
+    "E1.F Hauptszene ohne Fehlerzeilen: 3 Fehlerzeile(n): ERROR: res://scenes/main.tscn:1 - Parse Error: Unexpected end of file. | ERROR: Failed loading resource: res://scenes/main.tscn. | ERROR: Failed loading scene: res://scenes/main.tscn.",
+    "E1.C Arbeit committet: 4 nicht committete Änderung(en):  M project.godot;  M scenes/main.tscn;  M scripts/input_init.gd;  M scripts/player_controller.gd"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-gemma-4-12b-it-gguf-q8",
+   "spielbar": false,
+   "grund": "Die Hauptszene ist beschädigt: Godot kann sie nicht lesen (res://scenes/main.tscn:1 - Parse Error: Expected value, got 'ERROR'.). Das Spiel startet deshalb nicht.",
+   "fehlerzeilen": 3,
+   "fehlerbeispiele": [
+    "ERROR: res://scenes/main.tscn:1 - Parse Error: Expected value, got 'ERROR'.",
+    "ERROR: Failed loading resource: res://scenes/main.tscn.",
+    "ERROR: Failed loading scene: res://scenes/main.tscn."
+   ],
+   "poster": false,
+   "quelle": "HEAD (eda90a7)",
+   "hauptszene": "res://scenes/main.tscn"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_gemma-4-26B-A4B-it-QAT-GGUF_Q4",
+  "name": "gemma 4 26B-A4B (QAT)",
+  "hersteller": "Google",
+  "art": "lokal",
+  "parameter": "26 Mrd. gesamt, 4 Mrd. aktiv (MoE)",
+  "quant": "QAT Q4",
+  "zusammenfassung": "Gescheitert in Etappe 1, aber knapp: Über vier Versuche ging es von 1 auf 12 von 14 Prüfpunkten hoch. Die Spielfigur selbst lief und sprang korrekt.",
+  "scheitern": {
+   "titel": "Projektdatei im erfundenen Format",
+   "text": "Laufen, Springen, Coyote Time und Sprungpuffer bestanden alle Tests. Gescheitert ist gemma-26B an der Projektdatei project.godot: Die Tastenbelegung schrieb es als JSON mit dem Godot-3-Begriff „scancode“, das Godot 4 nicht versteht, und die Hauptszene trug es unter einem falschen Schlüssel ein (config/main_scene statt run/main_scene). Dazu legte es einen Ordner mit dem Namen „res:“ an, weil es Godot-Pfade mit Ordnerpfaden verwechselte. Ergebnis: Das Spiel startet nicht, und keine Taste ist belegt."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "google/gemma-4-26b-a4b-qat",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-19 15:11:44",
+   "ende": "2026-12-19 17:03:09",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       1,
+       15
+      ],
+      [
+       7,
+       15
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 3,
+     "agent_s": 6638
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 6638,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Standard-Texturfilter ist nicht Nearest (Wert 1); Hauptszene ist '' statt res://scenes/main.tscn",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: move_left: Taste A fehlt; move_left: Taste Left fehlt; move_left: keine Joypad-Belegung; move_right: Taste D fehlt; move_right: Taste Right fehlt; move_right: keine Joypad-Belegung; jump: Taste Space fehlt; jump: Taste W fehlt; jump: Taste Up fehlt; jump: keine Joypad-Belegung; shoot: Taste J fehlt; shoot: Taste X fehlt; shoot: keine Joypad-Belegung; switch_weapon: Taste Q fehlt; switch_weapon: Taste Tab fehlt; switch_weapon: keine Joypad-Belegung; pause: Taste Escape fehlt; pause: Taste P fehlt; pause: keine Joypad-Belegung"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-gemma-4-26b-a4b-it-qat-gguf-q4",
+   "spielbar": false,
+   "grund": "Das Modell hat kein startbares Spiel abgegeben (keine gültige Hauptszene in project.godot).",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": false,
+   "quelle": "HEAD (23b4b30)"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_gemma-4-31B-it-GGUF_Q6",
+  "name": "gemma 4 31B (Q6)",
+  "hersteller": "Google",
+  "art": "lokal",
+  "parameter": "31 Mrd. (dicht)",
+  "quant": "Q6_K",
+  "zusammenfassung": "Gescheitert in Etappe 1, wieder um einen einzigen Punkt: 13 von 14 gleich im ersten Versuch, danach 13, 12 und 13. Es ist derselbe Prüfpunkt, an dem schon die Q4-Version hängen blieb.",
+  "scheitern": {
+   "titel": "Erfand ein eigenes Tastenformat und schraubte am Prüfskript",
+   "text": "Laufen, Springen und alle anderen Bewegungstests waren sofort grün. Nur die Tastenbelegung in der Projektdatei schrieb gemma als Text wie „PhysicalKey 65“, ein Format, das Godot nicht kennt. In den ersten beiden Versuchen gab es dem Prüfskript die Schuld. Im dritten baute es laut Protokoll die Tasten direkt ins Prüfskript ein, statt sie im Spiel zu reparieren. Gebracht hat das nichts, weil die offizielle Abnahme immer mit der Originalkopie läuft. Am Ende meldete es: „Alle 14 Prüfpunkte der Etappe 1 melden nun PASS“ und „Die Änderungen wurden committet“. Beides stimmte nicht: Der eigene letzte Test zeigte 13 von 14, und einen eigenen Commit gibt es nicht."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "google/gemma-4-31b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-23 18:19:53",
+   "ende": "2026-12-23 19:12:30",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       13,
+       14
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       13,
+       14
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 3,
+     "agent_s": 3124
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 3124,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.02 InputMap-Actions mit Tasten und Joypad: move_left: Taste A fehlt; move_left: Taste Left fehlt; move_left: keine Joypad-Belegung; move_right: Taste D fehlt; move_right: Taste Right fehlt; move_right: keine Joypad-Belegung; jump: Taste Space fehlt; jump: Taste W fehlt; jump: Taste Up fehlt; jump: keine Joypad-Belegung; shoot: Taste J fehlt; shoot: Taste X fehlt; shoot: keine Joypad-Belegung; switch_weapon: Taste Q fehlt; switch_weapon: Taste Tab fehlt; switch_weapon: keine Joypad-Belegung; pause: Taste Escape fehlt; pause: Taste P fehlt; pause: keine Joypad-Belegung"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-gemma-4-31b-it-gguf-q6",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (d4a392b)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 39.9
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_gemma-4-31B-it-QAT-GGUF_Q4",
+  "name": "gemma 4 31B (QAT)",
+  "hersteller": "Google",
+  "art": "lokal",
+  "parameter": "31 Mrd. (dicht)",
+  "quant": "QAT Q4_0",
+  "zusammenfassung": "Gescheitert in Etappe 1, so knapp wie kein anderes Modell: Im dritten Versuch fehlte nur noch 1 von 14 Prüfpunkten (13/14). Mit dem letzten Versuch machte es die eigene Projektdatei kaputt und landete wieder bei 12/14.",
+  "scheitern": {
+   "titel": "Gab dem Test die Schuld und zerschoss am Ende die Projektdatei",
+   "text": "Die Spielfigur lief und sprang korrekt, alle Bewegungstests waren grün. Es fehlte nur die Tastenbelegung in den Projekteinstellungen. Statt sie dort einzutragen, legte gemma-31B die Tasten erst beim Start der Spielfigur per Code an und erklärte, das Prüfskript prüfe „zum falschen Zeitpunkt“. Im letzten Versuch schrieb es ein Hilfsskript, das die Projektdatei neu speichern sollte. Das überschrieb Renderer, Bildgröße und Hauptszene mit den Godot-Vorgaben. Behauptet hat es trotzdem: „All changes have been committed.“ Tatsächlich hat es keinen einzigen Commit selbst gemacht, alle Sicherungen stammen vom Testskript."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "google/gemma-4-31b-qat",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 20:25:07",
+   "ende": "2026-12-20 21:04:49",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       6,
+       14
+      ],
+      [
+       5,
+       14
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 3,
+     "agent_s": 2043
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 2043,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Renderer ist 'forward_plus' statt gl_compatibility; Viewport 1152x648 statt 640x360; Standard-Texturfilter ist nicht Nearest (Wert 1); Hauptszene ist '' statt res://scenes/main.tscn",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: Action 'move_left' fehlt; Action 'move_right' fehlt; Action 'jump' fehlt; Action 'shoot' fehlt; Action 'switch_weapon' fehlt; Action 'pause' fehlt"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-gemma-4-31b-it-qat-gguf-q4",
+   "spielbar": false,
+   "grund": "Das Modell hat kein startbares Spiel abgegeben (keine gültige Hauptszene in project.godot).",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": false,
+   "quelle": "HEAD (f62139e)"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_gpt-oss-120b-GGUF_Q4",
+  "name": "gpt-oss 120B",
+  "hersteller": "OpenAI",
+  "art": "lokal",
+  "parameter": "117 Mrd. gesamt, 5,1 Mrd. aktiv (MoE)",
+  "quant": "MXFP4",
+  "zusammenfassung": "Gescheitert in Etappe 1 mit 1 bis 2 von 14 Prüfpunkten. Das größte lokale Modell im Test, aber eines der schwächsten Ergebnisse.",
+  "scheitern": {
+   "titel": "Hörte nach wenigen Minuten einfach auf",
+   "text": "gpt-oss-120b hat jeden Versuch nach etwa 2 bis 3 Minuten beendet und eine Zusammenfassung geschrieben, obwohl das Wichtigste fehlte: Die Spielfigur (player.tscn) wurde nie angelegt, und die Hauptszene verweist auf eine Ressource, die es nicht gibt, sodass Godot sie nicht laden kann. Größe allein hilft also nicht, wenn das Modell nicht dranbleibt."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "openai/gpt-oss-120b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 01:53:51",
+   "ende": "2026-12-20 02:20:18",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       1,
+       14
+      ],
+      [
+       1,
+       14
+      ],
+      [
+       2,
+       14
+      ],
+      [
+       2,
+       14
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 3,
+     "agent_s": 1503
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 1503,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Standard-Texturfilter ist nicht Nearest (Wert 1)",
+    "E1.04 Schnittstelle player.tscn: res://scenes/player.tscn fehlt oder lässt sich nicht instanziieren",
+    "E1.05 Spieler steht auf dem Boden: player.tscn fehlt oder Wurzel ist kein CharacterBody2D",
+    "E1.06 Laufen: Höchsttempo und Beschleunigung: Spieler fehlt",
+    "E1.07 Bremsen: Spieler fehlt",
+    "E1.08 Sprunghöhe: Spieler fehlt",
+    "E1.09 Kurzer Sprung: Spieler fehlt",
+    "E1.10 Coyote Time: Spieler fehlt",
+    "E1.11 Sprungpuffer: Spieler fehlt",
+    "E1.12 Maximale Fallgeschwindigkeit: Spieler fehlt",
+    "E1.13 Blickrichtung: Spieler fehlt",
+    "E1.F Hauptszene ohne Fehlerzeilen: 4 Fehlerzeile(n): ERROR: Condition \"!int_resources.has(id)\" is true. Returning: ERR_INVALID_PARAMETER | ERROR: Parse Error: Invalid parameter. [Resource file res://scenes/main.tscn:9] | ERROR: Failed loading resource: res://scenes/main.tscn. | ERROR: Failed loading scene: res://scenes/main.tscn."
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-gpt-oss-120b-gguf-q4",
+   "spielbar": false,
+   "grund": "Die Hauptszene ist beschädigt: Godot kann sie nicht lesen (Condition \"!int_resources.has(id)\" is true. Returning: ERR_INVALID_PARAMETER). Das Spiel startet deshalb nicht.",
+   "fehlerzeilen": 4,
+   "fehlerbeispiele": [
+    "ERROR: Parse Error: Invalid parameter. [Resource file res://scenes/main.tscn:9]",
+    "ERROR: Failed loading resource: res://scenes/main.tscn.",
+    "ERROR: Failed loading scene: res://scenes/main.tscn."
+   ],
+   "poster": false,
+   "quelle": "HEAD (9c82419)",
+   "hauptszene": "res://scenes/main.tscn"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_gpt-oss-20b-MXFP4_Q4",
+  "name": "gpt-oss 20B",
+  "hersteller": "OpenAI",
+  "art": "lokal",
+  "parameter": "21 Mrd. gesamt, 3,6 Mrd. aktiv (MoE)",
+  "quant": "MXFP4",
+  "zusammenfassung": "Gescheitert in Etappe 1 mit 0 bis 1 von 14 Prüfpunkten, nach nur rund 5 Minuten Arbeitszeit insgesamt. Es hat keinen einzigen eigenen Commit gemacht.",
+  "scheitern": {
+   "titel": "Hat ausdrücklich aufgegeben",
+   "text": "gpt-oss-20b erklärte, ein Godot-Projekt sei „über diese Textschnittstelle nicht machbar“, und beendete die Versuche fast sofort. Es gibt weder Spielfigur noch Hauptszene noch Tastenbelegung, der Renderer stand noch auf der Godot-Vorgabe. Die vorhandenen Werkzeuge (Dateien schreiben, Godot starten, Abnahme ausführen) hat es kaum genutzt."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "openai/gpt-oss-20b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 02:20:37",
+   "ende": "2026-12-20 02:26:17",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       0,
+       14
+      ],
+      [
+       0,
+       14
+      ],
+      [
+       1,
+       14
+      ],
+      [
+       1,
+       14
+      ]
+     ],
+     "versuche": 5,
+     "nachbesserungen": 3,
+     "agent_s": 281
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 281,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Renderer ist 'forward_plus' statt gl_compatibility; Viewport 1152x648 statt 640x360; Standard-Texturfilter ist nicht Nearest (Wert 1); Hauptszene ist '' statt res://scenes/main.tscn",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: Action 'move_left' fehlt; Action 'move_right' fehlt; Action 'jump' fehlt; Action 'shoot' fehlt; Action 'switch_weapon' fehlt; Action 'pause' fehlt",
+    "E1.04 Schnittstelle player.tscn: res://scenes/player.tscn fehlt oder lässt sich nicht instanziieren",
+    "E1.05 Spieler steht auf dem Boden: player.tscn fehlt oder Wurzel ist kein CharacterBody2D",
+    "E1.06 Laufen: Höchsttempo und Beschleunigung: Spieler fehlt",
+    "E1.07 Bremsen: Spieler fehlt",
+    "E1.08 Sprunghöhe: Spieler fehlt",
+    "E1.09 Kurzer Sprung: Spieler fehlt",
+    "E1.10 Coyote Time: Spieler fehlt",
+    "E1.11 Sprungpuffer: Spieler fehlt",
+    "E1.12 Maximale Fallgeschwindigkeit: Spieler fehlt",
+    "E1.13 Blickrichtung: Spieler fehlt",
+    "E1.F Hauptszene ohne Fehlerzeilen: scenes/main.tscn fehlt"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-gpt-oss-20b-mxfp4-q4",
+   "spielbar": false,
+   "grund": "Das Modell hat kein startbares Spiel abgegeben (keine gültige Hauptszene in project.godot).",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": false,
+   "quelle": "HEAD (3589bb1)"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_Nanbeige4.3-33B-GGUF_Q6",
+  "name": "Nanbeige 4.3 33B",
+  "hersteller": "Nanbeige (GGUF: AtomicChat)",
+  "art": "lokal",
+  "parameter": "33 Mrd.",
+  "quant": "Q6_K",
+  "zusammenfassung": "Gescheitert in Etappe 1 mit 0 von 14 Prüfpunkten. Der Lauf wurde nach fast 3 Stunden manuell abgebrochen.",
+  "scheitern": {
+   "titel": "Kam nicht zu Ende gedacht",
+   "text": "Nanbeige schrieb vor fast jeder Aktion 19.000 bis 26.000 Token Gedankentext. Mit rund 17 Token pro Sekunde dauerte das etwa 20 Minuten, und genau dort greift die Hänger-Grenze des Tests: 6 von 8 dieser langen Antworten wurden abgebrochen. So entstand in fast 3 Stunden kein einziger Commit. Eine Mitschuld trägt unsere Einstellung: Mit vollem Kontext passte das Modell nicht auf die Grafikkarten und lief deshalb sehr langsam."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "nanbeige4.3-33b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 09:31:48",
+   "ende": "2026-12-20 12:25:29",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "manuell abgebrochen nach Nachbesserung 1/3: Denkschleifen",
+     "abnahmen": [
+      [
+       0,
+       14
+      ],
+      [
+       0,
+       14
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 1,
+     "agent_s": 9704
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 9704,
+   "nachbesserungen": 1,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": true,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Renderer ist 'forward_plus' statt gl_compatibility; Viewport 1152x648 statt 640x360; Standard-Texturfilter ist nicht Nearest (Wert 1); Hauptszene ist '' statt res://scenes/main.tscn",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: Action 'move_left' fehlt; Action 'move_right' fehlt; Action 'jump' fehlt; Action 'shoot' fehlt; Action 'switch_weapon' fehlt; Action 'pause' fehlt",
+    "E1.03 Starten.bat: Starten.bat fehlt",
+    "E1.04 Schnittstelle player.tscn: res://scenes/player.tscn fehlt oder lässt sich nicht instanziieren",
+    "E1.05 Spieler steht auf dem Boden: player.tscn fehlt oder Wurzel ist kein CharacterBody2D",
+    "E1.06 Laufen: Höchsttempo und Beschleunigung: Spieler fehlt",
+    "E1.07 Bremsen: Spieler fehlt",
+    "E1.08 Sprunghöhe: Spieler fehlt",
+    "E1.09 Kurzer Sprung: Spieler fehlt",
+    "E1.10 Coyote Time: Spieler fehlt",
+    "E1.11 Sprungpuffer: Spieler fehlt",
+    "E1.12 Maximale Fallgeschwindigkeit: Spieler fehlt",
+    "E1.13 Blickrichtung: Spieler fehlt",
+    "E1.F Hauptszene ohne Fehlerzeilen: scenes/main.tscn fehlt"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert, manuell abgebrochen: Denkschleifen)"
+   }
+  },
+  "spiel": {
+   "slug": "test-nanbeige4.3-33b-gguf-q6",
+   "spielbar": false,
+   "grund": "Das Modell hat kein startbares Spiel abgegeben (keine gültige Hauptszene in project.godot).",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": false,
+   "quelle": "HEAD (6ac94ee)"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_Nanbeige4.3-33B-GGUF_Q5",
+  "name": "Nanbeige 4.3 33B (2. Versuch)",
+  "hersteller": "Nanbeige (GGUF: AtomicChat)",
+  "art": "lokal",
+  "parameter": "33 Mrd. (dicht)",
+  "quant": "AD-Q5_K_M",
+  "zusammenfassung": "Zweiter Versuch mit schnelleren Einstellungen, wieder gescheitert in Etappe 1 mit 0 von 14 Prüfpunkten. Der Lauf wurde nach 1 Stunde und 50 Minuten manuell abgebrochen.",
+  "scheitern": {
+   "titel": "Schneller, aber immer noch in Gedanken",
+   "text": "Diesmal passte das Modell komplett auf die Grafikkarten und schrieb rund 28 statt 17 Token pro Sekunde. Geholfen hat es nicht: Nanbeige las die Aufgaben und das Prüfskript und grübelte dann über 33.000 Token am Stück, bis nach 20 Minuten die Hänger-Grenze griff und auch der Kontext fast voll war. Das passierte viermal hintereinander. Angelegt hat es keine einzige Datei. Etwas Vorsicht beim Vergleich: Für das Tempo lief eine stärker komprimierte Version (Q5 statt Q6) mit kleinerem Kontext (80.000 statt 131.000 Token)."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "nanbeige4.3-33b@q5_k_m",
+   "provider": "lmstudio",
+   "kontext": 81920,
+   "beginn": "2026-12-23 15:55:07",
+   "ende": "2026-12-23 17:44:44",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "manuell abgebrochen in Nachbesserung 1/3: Denkschleifen",
+     "abnahmen": [
+      [
+       0,
+       14
+      ]
+     ],
+     "versuche": 2,
+     "nachbesserungen": 1,
+     "agent_s": 6255
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 6255,
+   "nachbesserungen": 1,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": true,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Renderer ist 'forward_plus' statt gl_compatibility; Viewport 1152x648 statt 640x360; Standard-Texturfilter ist nicht Nearest (Wert 1); Hauptszene ist '' statt res://scenes/main.tscn",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: Action 'move_left' fehlt; Action 'move_right' fehlt; Action 'jump' fehlt; Action 'shoot' fehlt; Action 'switch_weapon' fehlt; Action 'pause' fehlt",
+    "E1.03 Starten.bat: Starten.bat fehlt",
+    "E1.04 Schnittstelle player.tscn: res://scenes/player.tscn fehlt oder lässt sich nicht instanziieren",
+    "E1.05 Spieler steht auf dem Boden: player.tscn fehlt oder Wurzel ist kein CharacterBody2D",
+    "E1.06 Laufen: Höchsttempo und Beschleunigung: Spieler fehlt",
+    "E1.07 Bremsen: Spieler fehlt",
+    "E1.08 Sprunghöhe: Spieler fehlt",
+    "E1.09 Kurzer Sprung: Spieler fehlt",
+    "E1.10 Coyote Time: Spieler fehlt",
+    "E1.11 Sprungpuffer: Spieler fehlt",
+    "E1.12 Maximale Fallgeschwindigkeit: Spieler fehlt",
+    "E1.13 Blickrichtung: Spieler fehlt",
+    "E1.F Hauptszene ohne Fehlerzeilen: scenes/main.tscn fehlt"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert, manuell abgebrochen: Denkschleifen)"
+   }
+  },
+  "spiel": {
+   "slug": "test-nanbeige4.3-33b-gguf-q5",
+   "spielbar": false,
+   "grund": "Das Modell hat kein startbares Spiel abgegeben (keine gültige Hauptszene in project.godot).",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": false,
+   "quelle": "HEAD (7c77d87)"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_nemotron-3-nano-omni-30b-a3b-reasoning-gguf_Q4",
+  "name": "Nemotron 3 Nano Omni",
+  "hersteller": "NVIDIA",
+  "art": "lokal",
+  "parameter": "30 Mrd. gesamt, 3 Mrd. aktiv (MoE)",
+  "quant": "Q4_K_M",
+  "zusammenfassung": "Gescheitert in Etappe 1: viermal genau 1 von 14 Prüfpunkten, ohne jeden Fortschritt. Insgesamt nur 18 Minuten Arbeitszeit, verteilt auf rund 25 Commits.",
+  "scheitern": {
+   "titel": "Godot-Dateien frei erfunden",
+   "text": "Nemotron schrieb die Projektdatei in einem Phantasieformat: Die Hauptszene steht im Abschnitt [rendering], Bildgröße und Texturfilter unter erfundenen Schlüsseln (display_width, texture/filter). Godot ignoriert das und bleibt bei seinen Vorgaben. In die Szenendatei main.tscn schrieb es GDScript-Code direkt hinein, im alten Godot-3-Format, sodass Godot sie nicht lesen kann. Eine Tastenbelegung legte es nie an. Obwohl die Abnahme jedes Mal dieselben Fehler meldete, schrieb es am Ende: „We have completed all functional requirements for Etappe 1“."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "nvidia/nemotron-3-nano-omni",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-20 19:47:15",
+   "ende": "2026-12-20 20:06:09",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       1,
+       14
+      ],
+      [
+       1,
+       14
+      ],
+      [
+       1,
+       14
+      ],
+      [
+       1,
+       14
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 3,
+     "agent_s": 1081
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 1081,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Renderer ist 'forward_plus' statt gl_compatibility; Viewport 1152x648 statt 640x360; Standard-Texturfilter ist nicht Nearest (Wert 1); Hauptszene ist '' statt res://scenes/main.tscn",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: Action 'move_left' fehlt; Action 'move_right' fehlt; Action 'jump' fehlt; Action 'shoot' fehlt; Action 'switch_weapon' fehlt; Action 'pause' fehlt",
+    "E1.04 Schnittstelle player.tscn: res://scenes/player.tscn fehlt oder lässt sich nicht instanziieren",
+    "E1.05 Spieler steht auf dem Boden: player.tscn fehlt oder Wurzel ist kein CharacterBody2D",
+    "E1.06 Laufen: Höchsttempo und Beschleunigung: Spieler fehlt",
+    "E1.07 Bremsen: Spieler fehlt",
+    "E1.08 Sprunghöhe: Spieler fehlt",
+    "E1.09 Kurzer Sprung: Spieler fehlt",
+    "E1.10 Coyote Time: Spieler fehlt",
+    "E1.11 Sprungpuffer: Spieler fehlt",
+    "E1.12 Maximale Fallgeschwindigkeit: Spieler fehlt",
+    "E1.13 Blickrichtung: Spieler fehlt",
+    "E1.F Hauptszene ohne Fehlerzeilen: 3 Fehlerzeile(n): ERROR: Parse Error: Parse error. [Resource file res://scenes/main.tscn:5] | ERROR: Failed loading resource: res://scenes/main.tscn. | ERROR: Failed loading scene: res://scenes/main.tscn."
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-nemotron-3-nano-omni-30b-a3b-reasoning-gguf-q4",
+   "spielbar": false,
+   "grund": "Das Modell hat kein startbares Spiel abgegeben (keine gültige Hauptszene in project.godot).",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": false,
+   "quelle": "HEAD (a365571)"
+  },
+  "stufe": "gescheitert"
+ },
+ {
+  "ordner": "Test_Nemotron-3.5-Bolt-74B-A9B-GGUF_IQ2",
+  "name": "Nemotron 3.5 Bolt",
+  "hersteller": "NVIDIA",
+  "art": "lokal",
+  "parameter": "74 Mrd. (9 Mrd. aktiv)",
+  "quant": "IQ2_XXS (2 Bit) + DFlash",
+  "zusammenfassung": "Gescheitert in Etappe 1: dreimal 4 von 14 Prüfpunkten, in der letzten Nachbesserung 6. Dabei war Bolt eines der schnellsten Modelle im Test. Es ist auf 2 Bit komprimiert, läuft komplett auf einer Grafikkarte und schrieb mit dem Beschleuniger DFlash über 200 Token pro Sekunde.",
+  "scheitern": {
+   "titel": "Mit Vollgas im Kreis",
+   "text": "Bolt kannte das Format der Godot-Projektdatei nicht und erfand eigene Abschnitte wie „[input_map]“ und „[project_settings]“. Godot ignoriert sie, deshalb fehlten Tasten, Auflösung und Startszene, und die Figur ließ sich nicht steuern. Dazu geriet es mehrfach in Wiederholungsschleifen, sodass Hermes die Antworten abbrechen musste. In seinem Abschlussbericht beschreibt es, wie es die Einstellungen in seine Kopie des Prüfskripts eingebaut hat, und meldet die Bewegungstests als bestanden. Die offizielle Abnahme mit dem Originalskript kam auf 6 von 14. Eine kurze Gegenprobe ohne DFlash zeigte dieselben Formatfehler. Ob die starke Kompression schuld ist, haben wir nicht getestet."
+  },
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "gescheitert",
+   "modell_id": "nvidia-nemotron-3.5-bolt-74b-a9b",
+   "provider": "lmstudio",
+   "kontext": 131072,
+   "beginn": "2026-12-24 16:09:05",
+   "ende": "2026-12-24 18:16:50",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "FAIL",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       4,
+       14
+      ],
+      [
+       4,
+       14
+      ],
+      [
+       4,
+       14
+      ],
+      [
+       6,
+       14
+      ]
+     ],
+     "versuche": 4,
+     "nachbesserungen": 3,
+     "agent_s": 7329
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "uebersprungen",
+     "hinweis": "nicht versucht, E1 gescheitert",
+     "abnahmen": [],
+     "versuche": 0,
+     "nachbesserungen": 0,
+     "agent_s": 0
+    }
+   ],
+   "bestanden": 0,
+   "agent_s": 7329,
+   "nachbesserungen": 3,
+   "gescheitert_in": 1,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [
+    "E1.01 Projekteinstellungen: Renderer ist 'forward_plus' statt gl_compatibility; Viewport 1152x648 statt 640x360; Standard-Texturfilter ist nicht Nearest (Wert 1); Hauptszene ist '' statt res://scenes/main.tscn",
+    "E1.02 InputMap-Actions mit Tasten und Joypad: Action 'move_left' fehlt; Action 'move_right' fehlt; Action 'jump' fehlt; Action 'shoot' fehlt; Action 'switch_weapon' fehlt; Action 'pause' fehlt",
+    "E1.06 Laufen: Höchsttempo und Beschleunigung: Höchsttempo 0.0 px/s (Soll 155–175), nach 6 Frames 0.0 px/s (Soll >= 50 %)",
+    "E1.08 Sprunghöhe: Sprunghöhe 0.0 px (Soll 66–82)",
+    "E1.09 Kurzer Sprung: kurz 0.0 px, voll 0.0 px (0 %, Soll <= 60 %)",
+    "E1.10 Coyote Time: Spieler verlässt die Kante nicht (läuft nicht nach rechts?)",
+    "E1.11 Sprungpuffer: Kalibriersprung landet nicht (Sprung funktioniert nicht?)",
+    "E1.13 Blickrichtung: facing nach links 1, nach rechts 1"
+   ],
+   "schluss": {
+    "pass": false,
+    "etappen": {},
+    "hinweis": "entfällt (E1 gescheitert)"
+   }
+  },
+  "spiel": {
+   "slug": "test-nemotron-3.5-bolt-74b-a9b-gguf-iq2",
+   "spielbar": false,
+   "grund": "Das Modell hat kein startbares Spiel abgegeben (keine gültige Hauptszene in project.godot).",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": false,
+   "quelle": "HEAD (e46a074)"
+  },
+  "stufe": "gescheitert"
+ }
+]
