@@ -1,5 +1,177 @@
 [
  {
+  "ordner": "Cloud Referenz_Test_Haiku-5.5",
+  "name": "Claude Haiku 5.5 (Cloud-Referenz)",
+  "hersteller": "Anthropic",
+  "art": "cloud",
+  "parameter": "Cloud-Modell, keine Angaben",
+  "quant": "–",
+  "zusammenfassung": "Hat alle 8 Etappen beim ersten Versuch bestanden, ohne eine einzige Nachbesserung, in rund 1 Stunde und 24 Minuten Arbeitszeit. Haiku ist das kleinste Claude-Modell im Test und brauchte etwas länger als Sonnet, schrieb dabei aber mehr als doppelt so viele Token. Billig blieb es trotzdem: Nach API-Preisen hätte der Lauf rund 2,70 Dollar gekostet, bei Sonnet waren es rund 9. Die Sounds erzeugte es mit eigenen Python-Skripten.",
+  "scheitern": null,
+  "pruefstand": "geprueft",
+  "lauf": {
+   "status": "bestanden",
+   "modell_id": "claude-haiku-5-5",
+   "provider": "anthropic",
+   "kontext": "Cloud (Anbieter-Standard)",
+   "beginn": "2026-12-25 15:29:17",
+   "ende": "2026-12-25 16:55:17",
+   "etappen": [
+    {
+     "nr": 1,
+     "titel": "Projekt, Steuerung, Bewegung",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       14,
+       14
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 270
+    },
+    {
+     "nr": 2,
+     "titel": "Gesundheit und Infektion",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 240
+    },
+    {
+     "nr": 3,
+     "titel": "Waffen",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 360
+    },
+    {
+     "nr": 4,
+     "titel": "Zombies",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       10,
+       10
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 541
+    },
+    {
+     "nr": 5,
+     "titel": "Levelabschnitt",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       11,
+       11
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 661
+    },
+    {
+     "nr": 6,
+     "titel": "Boss „Der Pumper“",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1051
+    },
+    {
+     "nr": 7,
+     "titel": "HUD, Pause, Sound und Musik",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 1412
+    },
+    {
+     "nr": 8,
+     "titel": "Grafik und Abgabe",
+     "status": "PASS",
+     "hinweis": "",
+     "abnahmen": [
+      [
+       9,
+       9
+      ]
+     ],
+     "versuche": 1,
+     "nachbesserungen": 0,
+     "agent_s": 511
+    }
+   ],
+   "bestanden": 8,
+   "agent_s": 5046,
+   "nachbesserungen": 0,
+   "gescheitert_in": null,
+   "manuell_abgebrochen": false,
+   "fail_zeilen": [],
+   "schluss": {
+    "pass": true,
+    "etappen": {
+     "1": "14/14",
+     "2": "9/9",
+     "3": "11/11",
+     "4": "10/10",
+     "5": "11/11",
+     "6": "9/9",
+     "7": "9/9",
+     "8": "9/9"
+    }
+   }
+  },
+  "spiel": {
+   "slug": "cloud-referenz-test-haiku-5.5",
+   "spielbar": true,
+   "grund": "",
+   "fehlerzeilen": 0,
+   "fehlerbeispiele": [],
+   "poster": true,
+   "quelle": "HEAD (dc737e3)",
+   "hauptszene": "res://scenes/main.tscn",
+   "groesse_mb": 41.3
+  },
+  "stufe": "bestanden"
+ },
+ {
   "ordner": "Cloud Referenz_Test_Opus-5.5",
   "name": "Claude Opus 5.5 (Cloud-Referenz)",
   "hersteller": "Anthropic",
